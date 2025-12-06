@@ -1,0 +1,68 @@
+[
+  {
+    "id": "aurora",
+    "name": "Aurora",
+    "species": "cyber-fox",
+    "mood": "happy",
+    "energy": 82,
+    "level": 3,
+    "xp": 25,
+    "xpToNext": 60,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Aurora"
+  },
+  {
+    "id": "zephyr",
+    "name": "Zephyr",
+    "species": "drone-cat",
+    "mood": "content",
+    "energy": 64,
+    "level": 5,
+    "xp": 50,
+    "xpToNext": 80,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Zephyr"
+  },
+  {
+    "id": "onyx",
+    "name": "Onyx",
+    "species": "mech-wolf",
+    "mood": "tired",
+    "energy": 36,
+    "level": 4,
+    "xp": 10,
+    "xpToNext": 70,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Onyx"
+  },
+  {
+    "id": "ember",
+    "name": "Ember",
+    "species": "nano-dragon",
+    "mood": "happy",
+    "energy": 90,
+    "level": 6,
+    "xp": 5,
+    "xpToNext": 90,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Ember"
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "species": "hover-hare",
+    "mood": "content",
+    "energy": 58,
+    "level": 2,
+    "xp": 30,
+    "xpToNext": 50,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Bolt"
+  },
+  {
+    "id": "nova",
+    "name": "Nova",
+    "species": "quantum-bird",
+    "mood": "happy",
+    "energy": 72,
+    "level": 7,
+    "xp": 45,
+    "xpToNext": 110,
+    "avatar": "https://api.dicebear.com/7.x/bottts/svg?seed=Nova"
+  }
+]
