@@ -1,0 +1,15 @@
+.settings-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.settings-page h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.settings-page__card {
+  max-width: 560px;
+  display: grid;
+  gap: 0.9rem;
+}

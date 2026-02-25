@@ -1,0 +1,40 @@
+.dashboard-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.dashboard-page__hero {
+  display: grid;
+  gap: 0.7rem;
+  padding: 1.2rem;
+}
+
+.dashboard-page__hero h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.dashboard-page__hero h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.dashboard-page__hero p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.dashboard-page__actions {
+  display: flex;
+  gap: 0.55rem;
+}
+
+.dashboard-page__actions a {
+  text-decoration: none;
+}
+
+@media (max-width: 560px) {
+  .dashboard-page__actions {
+    flex-direction: column;
+  }
+}

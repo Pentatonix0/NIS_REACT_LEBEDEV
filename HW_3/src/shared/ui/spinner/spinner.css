@@ -1,0 +1,23 @@
+.ui-spinner {
+  display: inline-block;
+  border-radius: 50%;
+  border: 2px solid var(--border-main);
+  border-top-color: var(--accent);
+  animation: spin 0.7s linear infinite;
+}
+
+.ui-spinner--md {
+  width: 20px;
+  height: 20px;
+}
+
+.ui-spinner--sm {
+  width: 14px;
+  height: 14px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

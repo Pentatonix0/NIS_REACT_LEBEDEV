@@ -1,0 +1,18 @@
+.ui-empty-state {
+  border: 1px dashed var(--border-main);
+  border-radius: 12px;
+  padding: 2rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.ui-empty-state__title {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-main);
+}
+
+.ui-empty-state__description {
+  margin: 0.5rem 0 0;
+  font-size: 0.92rem;
+}
