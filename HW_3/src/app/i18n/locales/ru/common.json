@@ -1,0 +1,98 @@
+{
+  "appTitle": "E-commerce Admin",
+  "common": {
+    "loading": "Загрузка...",
+    "retry": "Повторить",
+    "prev": "Назад",
+    "next": "Вперед",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "notFound": "Страница не найдена",
+    "backToDashboard": "Вернуться на главную",
+    "unknownError": "Произошла ошибка",
+    "empty": "Ничего не найдено"
+  },
+  "nav": {
+    "dashboard": "Дашборд",
+    "products": "Продукты",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "logout": "Выйти",
+    "login": "Войти",
+    "register": "Регистрация"
+  },
+  "auth": {
+    "title": "Вход в систему",
+    "subtitle": "Используйте тестовые DummyJSON данные",
+    "username": "Логин",
+    "password": "Пароль",
+    "submit": "Войти",
+    "helper": "Например: emilys / emilyspass",
+    "registerTitle": "Регистрация",
+    "registerDescription": "Demo-заглушка: API DummyJSON не поддерживает полноценную регистрацию.",
+    "registerCta": "Вернуться ко входу",
+    "required": "Поле обязательно",
+    "passwordShort": "Минимум 4 символа",
+    "invalidCredentials": "Неверный логин или пароль",
+    "unauthorized": "Сессия истекла, войдите снова"
+  },
+  "dashboard": {
+    "title": "Обзор",
+    "welcome": "Добро пожаловать",
+    "description": "Здесь доступен быстрый переход к ключевым разделам.",
+    "openProducts": "Открыть каталог",
+    "openProfile": "Открыть профиль"
+  },
+  "products": {
+    "title": "Каталог продуктов",
+    "searchLabel": "Поиск по названию",
+    "searchPlaceholder": "Введите название",
+    "searchButton": "Найти",
+    "clearButton": "Сбросить",
+    "price": "Цена",
+    "rating": "Рейтинг",
+    "category": "Категория",
+    "brand": "Бренд",
+    "details": "Подробнее",
+    "emptyTitle": "Продукты не найдены",
+    "emptyDescription": "Измените запрос или сбросьте фильтры"
+  },
+  "product": {
+    "title": "Продукт",
+    "description": "Описание",
+    "price": "Цена",
+    "rating": "Рейтинг",
+    "category": "Категория",
+    "brand": "Бренд",
+    "back": "Назад к продуктам",
+    "notFound": "Продукт не найден"
+  },
+  "profile": {
+    "title": "Профиль",
+    "name": "Имя",
+    "email": "Email",
+    "username": "Username",
+    "logout": "Выйти из аккаунта"
+  },
+  "settings": {
+    "title": "Настройки",
+    "language": "Язык",
+    "theme": "Тема",
+    "pageSize": "Размер страницы каталога",
+    "themeLight": "Светлая",
+    "themeDark": "Темная",
+    "languageRu": "Русский",
+    "languageEn": "English"
+  },
+  "logout": {
+    "title": "Выход",
+    "description": "Завершаем текущую сессию..."
+  },
+  "errors": {
+    "invalidCredentials": "Неверные учетные данные",
+    "unauthorized": "Необходима авторизация",
+    "FETCH_ERROR": "Ошибка сети",
+    "PARSING_ERROR": "Ошибка обработки ответа",
+    "unknown": "Неизвестная ошибка"
+  }
+}

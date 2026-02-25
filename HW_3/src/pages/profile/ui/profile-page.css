@@ -1,0 +1,35 @@
+.profile-page {
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-page h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.profile-page__card {
+  max-width: 560px;
+  display: grid;
+  gap: 1rem;
+}
+
+.profile-page__card dl {
+  margin: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.profile-page__card dl div {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.profile-page__card dt {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+.profile-page__card dd {
+  margin: 0;
+}
