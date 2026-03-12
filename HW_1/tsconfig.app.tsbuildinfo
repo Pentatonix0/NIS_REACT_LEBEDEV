@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/components/app.tsx","./src/components/moviecard.tsx","./src/components/moviegrid.tsx","./src/components/movietoolbar.tsx","./src/data/movies.ts","./src/types/movie.ts"],"version":"5.8.3"}

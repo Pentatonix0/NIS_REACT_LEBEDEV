@@ -1,0 +1,98 @@
+{
+  "appTitle": "E-commerce Admin",
+  "common": {
+    "loading": "Loading...",
+    "retry": "Retry",
+    "prev": "Prev",
+    "next": "Next",
+    "save": "Save",
+    "cancel": "Cancel",
+    "notFound": "Page not found",
+    "backToDashboard": "Back to dashboard",
+    "unknownError": "Unexpected error",
+    "empty": "Nothing found"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "auth": {
+    "title": "Sign in",
+    "subtitle": "Use DummyJSON test credentials",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "helper": "Example: emilys / emilyspass",
+    "registerTitle": "Register",
+    "registerDescription": "UI placeholder: DummyJSON does not provide full registration.",
+    "registerCta": "Back to login",
+    "required": "This field is required",
+    "passwordShort": "At least 4 characters",
+    "invalidCredentials": "Invalid username or password",
+    "unauthorized": "Session expired, log in again"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "welcome": "Welcome",
+    "description": "Use shortcuts to quickly open key sections.",
+    "openProducts": "Open catalog",
+    "openProfile": "Open profile"
+  },
+  "products": {
+    "title": "Product catalog",
+    "searchLabel": "Search by title",
+    "searchPlaceholder": "Type title",
+    "searchButton": "Search",
+    "clearButton": "Clear",
+    "price": "Price",
+    "rating": "Rating",
+    "category": "Category",
+    "brand": "Brand",
+    "details": "Details",
+    "emptyTitle": "No products found",
+    "emptyDescription": "Try changing your query or clear filters"
+  },
+  "product": {
+    "title": "Product",
+    "description": "Description",
+    "price": "Price",
+    "rating": "Rating",
+    "category": "Category",
+    "brand": "Brand",
+    "back": "Back to products",
+    "notFound": "Product not found"
+  },
+  "profile": {
+    "title": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "username": "Username",
+    "logout": "Sign out"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "pageSize": "Catalog page size",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "languageRu": "Russian",
+    "languageEn": "English"
+  },
+  "logout": {
+    "title": "Logout",
+    "description": "Ending current session..."
+  },
+  "errors": {
+    "invalidCredentials": "Invalid credentials",
+    "unauthorized": "Authorization required",
+    "FETCH_ERROR": "Network error",
+    "PARSING_ERROR": "Response parsing error",
+    "unknown": "Unknown error"
+  }
+}

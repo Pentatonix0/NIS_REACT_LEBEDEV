@@ -1,0 +1,31 @@
+.ui-input-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ui-input-field__label {
+  color: var(--text-muted);
+  font-size: 0.88rem;
+}
+
+.ui-input-field__control {
+  border: 1px solid var(--border-main);
+  border-radius: 10px;
+  padding: 0.62rem 0.75rem;
+  color: var(--text-main);
+  background: var(--surface-1);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ui-input-field__control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-focus);
+}
+
+.ui-input-field__error {
+  font-size: 0.78rem;
+  color: var(--danger-text);
+}
