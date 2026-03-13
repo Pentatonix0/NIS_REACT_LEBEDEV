@@ -1,0 +1,31 @@
+:root {
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #0c1f33;
+  background-color: #eef2f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1.5rem;
+  background:
+    radial-gradient(900px 420px at 10% 5%, #fff3d6 0%, transparent 70%),
+    radial-gradient(820px 520px at 90% 20%, #d8e6ff 0%, transparent 70%),
+    linear-gradient(135deg, #f4f7fb 0%, #e7eef8 55%, #f7f1ea 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}

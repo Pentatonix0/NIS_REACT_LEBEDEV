@@ -1,0 +1,14 @@
+{
+  "name": "sem-1-typescript-tasks",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "tsc -p .",
+    "task1": "npm run build && node dist/task_1/index.js",
+    "task2": "npm run build && node dist/task_2/index.js",
+    "task3": "npm run build && node dist/task_3/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}

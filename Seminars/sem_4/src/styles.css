@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+:root {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #13243f;
+  background:
+    radial-gradient(circle at top left, rgba(57, 99, 179, 0.16), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(255, 176, 107, 0.18), transparent 22%),
+    linear-gradient(180deg, #f4f7fc 0%, #eef2f8 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+:root[data-theme="dark"] {
+  color: #e2e8f0;
+  background:
+    radial-gradient(circle at top left, rgba(59, 130, 246, 0.16), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(15, 118, 110, 0.14), transparent 22%),
+    linear-gradient(180deg, #020617 0%, #0f172a 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: inherit;
+  color: inherit;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 16px 0 56px;
+}
+
+.hero-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, 0.9fr);
+  gap: 22px;
+  align-items: stretch;
+  margin-bottom: 24px;
+  padding: 28px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(90, 111, 153, 0.12);
+  box-shadow: 0 24px 48px rgba(30, 47, 79, 0.12);
+  backdrop-filter: blur(14px);
+}
+
+:root[data-theme="dark"] .hero-card {
+  background: rgba(15, 23, 42, 0.76);
+  border-color: rgba(148, 163, 184, 0.16);
+  box-shadow: 0 24px 48px rgba(2, 6, 23, 0.42);
+}
+
+.hero-card h2,
+.hero-card p {
+  margin-top: 0;
+}
+
+.hero-card h2 {
+  font-size: clamp(1.8rem, 3vw, 3rem);
+  line-height: 1.08;
+  margin-bottom: 14px;
+  color: #17315f;
+}
+
+:root[data-theme="dark"] .hero-card h2 {
+  color: #f8fafc;
+}
+
+.hero-card p {
+  color: #5c6e8d;
+  max-width: 62ch;
+}
+
+:root[data-theme="dark"] .hero-card p {
+  color: #cbd5e1;
+}
+
+.hero-stats {
+  display: grid;
+  gap: 12px;
+}
+
+.hero-stats div {
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(245, 248, 255, 0.92);
+  border: 1px solid rgba(90, 111, 153, 0.12);
+}
+
+:root[data-theme="dark"] .hero-stats div {
+  background: rgba(2, 6, 23, 0.44);
+  border-color: rgba(148, 163, 184, 0.14);
+}
+
+.hero-stats span {
+  display: block;
+  margin-bottom: 8px;
+  color: #60728f;
+}
+
+:root[data-theme="dark"] .hero-stats span {
+  color: #cbd5e1;
+}
+
+.hero-stats strong {
+  font-size: 1.15rem;
+  color: #17315f;
+}
+
+:root[data-theme="dark"] .hero-stats strong {
+  color: #f8fafc;
+}
+
+.dashboard-row {
+  margin-bottom: 24px;
+}
+
+.dashboard-row > * {
+  width: 100%;
+  min-width: 0;
+}
+
+.dashboard-row:last-of-type {
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1120px) {
+  .hero-card {
+    grid-template-columns: 1fr;
+  }
+}
